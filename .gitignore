@@ -1,0 +1,25 @@
+# ---- secrets ----
+config/token.txt
+config/ids.json
+
+# ---- runtime / generated data ----
+state/
+logs/
+work/
+archive/
+
+# ---- personal / large local assets ----
+voice_ref/
+models/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
